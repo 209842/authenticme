@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual envs
+venv/
+env/
+.venv/
+.env/
+
+# Distribuzioni
+build/
+dist/
+*.egg-info/
+*.egg
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dati utente sensibili (firme biometriche!)
+signatures/
+raw_recordings/
+*.signature.json
+*.raw.npz
+
+# Test deepfake locali
+test_videos/
+deepfakes/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
